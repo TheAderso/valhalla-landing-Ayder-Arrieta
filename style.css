@@ -1,0 +1,132 @@
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    background-color: #0D121C;
+    padding: 1rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.navbar-brand {
+    overflow: hidden;
+    text-overflow: ellipsis
+}
+
+.navbar a {
+    color: #FFFFFF;
+    justify-content: center; 
+    justify-items: space-between;
+
+}
+
+
+.portada {
+    background-color: #0D121C;
+    margin: 0 auto;
+    padding: 3%;
+    text-align: center;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid #D6F98A;
+    justify-items: center;
+}
+
+.img-fluid2 {
+    max-width: 135%;
+    height: auto;
+    border-radius: 15px;
+    border: 2px solid #D6F98A;
+    justify-items: center;
+    width: auto ;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.titulo-degradado {
+    background: linear-gradient(90deg, #D6F98A, #FFFFFF);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.form {
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px;
+    
+}
+
+.btn.btn-suscribir {
+    background-color: #D6F98A;
+    color: #0D121C;
+    border: 1px solid #D6F98A;
+    border-radius: 8px;
+    padding: 10px 25px;
+    font-weight: 600;
+}
+
+.btn.btn-suscribir:hover {
+    background-color: #B8DB6C;
+    color: #0D121C;
+    border-color: #B8DB6C;
+}
+
+.bi-box-arrow-in-right {
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+    vertical-align: middle;
+    color: #D6F98A;
+}
+
+.conoce-mas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #D6F98A;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.row2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+footer {
+    background-color: #0D121C;
+    color: #FFFFFF;
+    padding: 20px 0;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    margin-top: 50px;
+}
+
+.volver-arriba {
+    display: inline-block;
+    margin-top: 10px;
+    color: #D6F98A;
+    text-decoration: none;
+    font-weight: 600;
+}
